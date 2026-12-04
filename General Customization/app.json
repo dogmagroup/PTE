@@ -3,7 +3,7 @@
   "name": "General Customization",
   "publisher": "DogmaGroup",
   "version": "1.0.0.0",
-  "brief": "",
+  "brief": "Cronus UK per-tenant customizations (CRN)",
   "description": "",
   "privacyStatement": "",
   "EULA": "",
@@ -13,17 +13,17 @@
   "dependencies": [],
   "screenshots": [],
   "platform": "1.0.0.0",
-  "application": "22.0.0.0",
+  "application": "27.0.0.0",
   "idRanges": [
     {
-      "from": 50000,
-      "to": 50100
+      "from": 50100,
+      "to": 50199
     }
   ],
   "features": [
     "NoImplicitWith"
   ],
-  "runtime": "12.0",
+  "runtime": "16.0",
   "resourceExposurePolicy": {
     "allowDebugging": true,
     "allowDownloadingSource": false,

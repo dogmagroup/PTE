@@ -1,6 +1,7 @@
 {
-  "country": "us",
+  "country": "gb",
   "appFolders": [],
   "testFolders": [],
-  "bcptTestFolders": []
+  "bcptTestFolders": [],
+  "enableAppSourceCop": true
 }
